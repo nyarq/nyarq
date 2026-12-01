@@ -24,7 +24,7 @@ PALETTE = {
 MONO = "'SF Mono','SFMono-Regular','Cascadia Mono','Segoe UI Mono','Roboto Mono','DejaVu Sans Mono',monospace"
 
 USERNAME = 'nyarq'
-GREETING = 'Hi there! 👋'
+GREETING = 'Hi there!'
 BIO = 'Python을 주력으로 AI 관련 프로그램들을 만들고 있습니다.'
 
 # skillicons.dev ids, one row. SQL has no generic icon there, so MySQL stands in.
