@@ -26,7 +26,7 @@
 
   <path d="M794 22 H818 V46" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5"/>
 
-  <text x="56" y="76" font-family="'Segoe UI','Pretendard','Apple SD Gothic Neo','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="20" fill="#958db3">Hi there! 👋</text>
+  <text x="56" y="76" font-family="'Segoe UI','Pretendard','Apple SD Gothic Neo','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="20" fill="#958db3">Hi there!</text>
   <text x="54" y="138" font-family="'Segoe UI','Pretendard','Apple SD Gothic Neo','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#ece8ff">I'm <tspan fill="#a78bfa">nyarq</tspan></text>
   <text x="56" y="184" font-family="'Segoe UI','Pretendard','Apple SD Gothic Neo','Noto Sans KR',Helvetica,Arial,sans-serif" font-size="17" fill="#958db3">Python을 주력으로 AI 관련 프로그램들을 만들고 있습니다.</text>
 
